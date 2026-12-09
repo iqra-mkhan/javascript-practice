@@ -1,2 +1,2 @@
 # javascript-practice
-My javasript learning and practice projects
+My javascript learning and practice project
