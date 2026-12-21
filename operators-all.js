@@ -1,6 +1,7 @@
 // operators-all.js //
 // Arithmetic operators//
-let a=10;
+{ 
+    let a=10;
 let b=3;
 console.log("add:",a+b);
 console.log("subtract:",a-b);
@@ -51,7 +52,7 @@ let first= "Iqra";
 let last= "Khan";
 console.log (first + " " + last);
 let msg = "Hello";
-let msg+= "World";
+msg+= "World";
 console.log (msg);
 console.log ("5" + 2);
 console.log ("5" - 2);
@@ -71,3 +72,4 @@ console.log(typeof null); // object //
 // Nullish operator //
 let username = null;
 console.log (username ?? "Guest"); // output: Guest //
+}
